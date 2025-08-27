@@ -30,5 +30,32 @@ This menu allows you to:
 ## 📦 Installation
 1. Download the latest release from the [Releases page](./releases).  
 2. Run the **LRPE Installer v1.1.07**.  
-3. The app will be installed to:  
+3. The app will be installed to:  %ProgramFiles%\MAcorp\LRPE
+4. A Start Menu shortcut and uninstall entry will be created automatically.  
+
+---
+
+## 🛠️ Usage
+1. Lock your PC or go to the login screen.  
+2. Press **Shift 5 times**.  
+3. Enter your PIN.  
+4. Access the LRPE recovery menu.  
+
+---
+
+## 📜 License
+This project is licensed under the [Apache 2.0 License](./LICENSE).  
+Use freely, but with credit to the author.
+
+---
+
+## ⭐ Contributing
+- Found a bug? Open an [Issue](./issues).  
+- Want to improve LRPE? Submit a Pull Request!  
+
+---
+
+## ⚠️ Disclaimer
+LRPE is provided **as-is** with no warranty.  
+Improper use (or messing with system files) can break your system. Use carefully and only on machines you own.
 
